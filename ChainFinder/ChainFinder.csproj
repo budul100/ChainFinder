@@ -7,7 +7,7 @@
 
 	<PropertyGroup Label="Package">
 		<PackageId>budul.ChainFinder</PackageId>
-		<Version>1.1.0</Version>
+		<Version>1.2.0</Version>
 		<Authors>budul100</Authors>
 		<Description>Generic helper library to build chains (connected paths) from directed elements such as track segments or graph edges.</Description>
 		<PackageTags>graph;chain;path;edges;depth-first-search;network;rail;transit</PackageTags>
