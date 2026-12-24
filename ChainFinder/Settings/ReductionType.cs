@@ -1,13 +1,22 @@
 namespace ChainFinder.Settings;
 
+/// <summary>
+/// Specifies how chains are reduced after they are found.
+/// </summary>
 public enum ReductionType
 {
-    // Raw maximal chains, nothing is dropped or cut
+    /// <summary>
+    /// Keeps raw maximal chains without dropping or cutting them.
+    /// </summary>
     None,
 
-    // Drops chains that are a contiguous part of a longer chain
+    /// <summary>
+    /// Drops chains that are a contiguous part of a longer chain.
+    /// </summary>
     Overlaps,
 
-    // Cuts chains at edges already used by a longer chain
+    /// <summary>
+    /// Cuts chains at edges already used by a longer chain.
+    /// </summary>
     NonOverlaps
 }

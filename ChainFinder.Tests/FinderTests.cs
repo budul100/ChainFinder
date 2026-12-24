@@ -68,6 +68,8 @@ public class FinderTests
     [MemberData(nameof(NamedCases), DisableDiscoveryEnumeration = true)]
     public void Chains_are_connected_and_cover_all_edges(string name, TestEdge[] edges)
     {
+        Assert.False(string.IsNullOrWhiteSpace(name));
+
         var chains = Run(edges, allowEdgeReuse: false);
 
         AssertConnected(chains);
@@ -78,6 +80,8 @@ public class FinderTests
     [MemberData(nameof(NamedCases), DisableDiscoveryEnumeration = true)]
     public void Chains_never_revisit_a_key(string name, TestEdge[] edges)
     {
+        Assert.False(string.IsNullOrWhiteSpace(name));
+
         foreach (var chain in Run(edges, allowEdgeReuse: true))
         {
             Assert.Equal(chain.Length, chain.Select(e => e.From).Distinct().Count());
